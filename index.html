@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapyLoops | Handmade Crochet & Felt Crafts</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo">CapyLoops<span>♡</span></a>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#order">Place an Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="section-label">WELCOME TO CAPYLOOPS</p>
+                <h1>Little Loops,<br><span>Big Smiles.</span></h1>
+                <p>CapyLoops makes cozy crochet creations and adorable felt crafts, handmade with love and a little bit of creativity. From cute little gifts to personalized creations, there's something special waiting for you!</p>
+                <a href="#products" class="main-btn">Explore Our Crafts <span>♡</span></a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/capyloopslogo.jpg" alt="CapyLoops handmade crafts">
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-label">01 / ABOUT US</div>
+            <h2>Meet CapyLoops <span>♡</span></h2>
+            <p>Welcome to CapyLoops, a small creative space for handmade crochet and felt crafts. Every piece is carefully made with patience, creativity, and love. We believe that even the smallest handmade creation can bring happiness to someone's day.</p>
+        </section>
+
+        <section class="products section" id="products">
+            <div class="section-label">02 / OUR PRODUCTS</div>
+            <h2>Made Just for You!</h2>
+            <p class="section-description">Discover our handmade creations and find something cute to take home.</p>
+
+            <div class="product-container">
+                <a href="#order" class="product-card">
+                    <img src="images/crochet.jpg" alt="Handmade crochet crafts">
+                    <div class="product-info">
+                        <h3>Crochet Crafts</h3>
+                        <p>Soft, cozy, and adorable crochet creations made by hand.</p>
+                        <span>Order Now ♡</span>
+                    </div>
+                </a>
+
+                <a href="#order" class="product-card">
+                    <img src="images/felt.jpg" alt="Handmade felt crafts">
+                    <div class="product-info">
+                        <h3>Felt Crafts</h3>
+                        <p>Colorful and cute felt creations made with care.</p>
+                        <span>Order Now ♡</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="order section" id="order">
+            <div class="order-content">
+                <div class="section-label">03 / PLACE AN ORDER</div>
+                <h2>Let's Make<br>Something Cute!</h2>
+                <p>Have something special in mind? Tell us what you'd like, and we'll make it extra special just for you!</p>
+                <div class="order-note">
+                    <span>♡</span>
+                    <p>Every creation is handmade with love. Customized orders are welcome!</p>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <form id="order-form">
+                    <h3>Order Details <span>♡</span></h3>
+                    <p class="form-description">Please fill out the details below.</p>
+
+                    <div class="form-group">
+                        <label for="customer">Full Name *</label>
+                        <input type="text" id="customer" name="customer" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="09XXXXXXXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="craft">Craft Type *</label>
+                        <select id="craft" name="craft" required>
+                            <option value="" disabled selected>Select craft type</option>
+                            <option value="Crochet Crafts">Crochet Crafts</option>
+                            <option value="Felt Crafts">Felt Crafts</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item">Item / Design *</label>
+                        <input type="text" id="item" name="item" placeholder="What would you like us to make?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Quantity *</label>
+                        <input type="number" id="quantity" name="quantity" min="1" placeholder="Enter quantity" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="custom">Customization Details</label>
+                        <textarea id="custom" name="custom" rows="3" placeholder="Preferred colors, size, or other details..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Delivery Address *</label>
+                        <textarea id="address" name="address" rows="2" placeholder="Enter your complete delivery address" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" name="notes" rows="3" placeholder="Anything else you want us to know?"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Order ♡</button>
+                    <p class="required-note">* Required fields</p>
+                </form>
+
+                <div id="confirmation-message" class="confirmation-message" role="status" aria-live="polite">
+                    <div class="success-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Order Submitted Successfully!</h3>
+                    <p class="thank-you">Thank you for choosing CapyLoops, <strong id="confirmed-name"></strong>!</p>
+
+                    <h4>Your Order Summary</h4>
+
+                    <div class="order-summary">
+                        <p><strong>Full Name:</strong> <span id="confirmed-name-summary"></span></p>
+                        <p><strong>Email:</strong> <span id="confirmed-email"></span></p>
+                        <p><strong>Phone:</strong> <span id="confirmed-phone"></span></p>
+                        <p><strong>Craft Type:</strong> <span id="confirmed-craft"></span></p>
+                        <p><strong>Item / Design:</strong> <span id="confirmed-item"></span></p>
+                        <p><strong>Quantity:</strong> <span id="confirmed-quantity"></span></p>
+                        <p><strong>Customization:</strong> <span id="confirmed-custom"></span></p>
+                        <p><strong>Delivery Address:</strong> <span id="confirmed-address"></span></p>
+                        <p><strong>Additional Notes:</strong> <span id="confirmed-notes"></span></p>
+                    </div>
+
+                    <p class="confirmation-footer">We'll contact you soon to confirm your order details. Thank you for supporting our small business! ♡</p>
+
+                    <button type="button" id="new-order-btn" class="submit-btn">Place Another Order ♡</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="logo">CapyLoops<span>♡</span></a>
+                <p>Little handmade things, made to make you smile.</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="mailto:your-email@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 CapyLoops. All rights reserved.</p>
+            <p>Made with love and little loops ♡</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
